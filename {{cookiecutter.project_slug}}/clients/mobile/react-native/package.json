@@ -198,6 +198,9 @@
     "metro-transform-worker": "0.83.8",
     "compression": ">=1.8.2 <2.0.0",
     "source-map-js": ">=1.2.2 <2.0.0",
-    "postcss-selector-parser": ">=7.1.6 <8.0.0"
+    "postcss-selector-parser": ">=7.1.6 <8.0.0",
+    "css-select": {
+      "css-what": ">=8.1.0 <9.0.0"
+    }
   }
 }
